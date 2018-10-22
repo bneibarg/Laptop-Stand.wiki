@@ -9,5 +9,6 @@ The top was started by creating a sketch off the top face of the legs. Then usin
 ## TOP
 ![top](https://raw.githubusercontent.com/bneibarg/Laptop-Stand/master/top.png)
 ## Step 3: The Supports
-
+The supports were made by creating an offset plane from the front surface of the legs that we can start our sketch on. The offset planes was first constraint to fit the size required then a rectangle sketch was created across both legs.Then all faces were selected except for one rectangle on each face, allowing us to create a cut out when extruded. After being extruded, the cut outs were shaped with the filet tool to fit properly into the stand. This process was then repeated to another offset plane farther back, creating a second support.
+![support](https://raw.githubusercontent.com/bneibarg/Laptop-Stand/master/support.png)
 
